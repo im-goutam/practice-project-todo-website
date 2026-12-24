@@ -3,7 +3,6 @@
     margin: 0;
     font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
     box-sizing: border-box;
-    /* border: 2px solid; */
 }
 :root{
     --border:1px solid #E2E8F0;
