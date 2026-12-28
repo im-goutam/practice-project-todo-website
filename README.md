@@ -1,3 +1,6 @@
+
+
+
 # Taskly – Todo List App 🚀
 
 Taskly is a simple and interactive Todo List application that helps users manage their daily tasks efficiently. Users can add tasks, assign priorities, and filter them based on their completion status.
@@ -18,9 +21,9 @@ Taskly is a simple and interactive Todo List application that helps users manage
   <img src="https://skillicons.dev/icons?i=css" />&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://skillicons.dev/icons?i=js" />&nbsp;&nbsp;&nbsp;&nbsp;
 
-## 📸 Screenshots
+## 📸 Video
 
-<img src="https://github.com/im-goutam/practice-project-todo-website/blob/main/todo-project-screenshot.jpg">
+https://github.com/user-attachments/assets/556bc933-af2d-4595-8b91-1fd8e3bc1f3c
 
 ## 💡 What I Learned
 
